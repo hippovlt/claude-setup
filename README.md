@@ -26,3 +26,7 @@ Le script initialise les modèles locaux de mémoire et d'agent, préserve les f
 Voir [le skill](SKILL.md), [l'architecture](docs/ARCHITECTURE.md) et [le dépannage](docs/TROUBLESHOOTING.md).
 
 Les dépendances externes ne sont pas redistribuées ici; leurs conditions de licence propres restent applicables.
+
+## Licence
+
+[Licence MIT](LICENSE) pour les contributions originales de ce dépôt et les éléments expressément autorisés sous MIT. Les éléments tiers conservent, le cas échéant, leurs propres conditions.
